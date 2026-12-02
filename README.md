@@ -3,7 +3,7 @@
 <h3 align="center">Mid-level Full Stack Developer | PHP & Laravel | Open to Relocation 🌍</h3>
 
 <p align="center">
-  I am a software developer with a degree in <strong>Systems Analysis and Development</strong> and a strong focus on building scalable RESTful APIs and robust backend architectures. With a background in Data Engineering and Cloud environments, I bridge the gap between solid infrastructure and efficient code.
+  Backend developer. I work daily on a private production PHP codebase in Brazil. This profile keeps the public projects I can show. Open to backend roles in Ireland.
 </p>
 
 ---
